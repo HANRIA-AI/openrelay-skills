@@ -1,0 +1,5 @@
+{
+  "platform": "macos",
+  "baseInstall": "export PATH=\"/opt/homebrew/bin:/usr/local/bin:$PATH\" && python3 --version && node -v",
+  "install": "export PATH=\"/opt/homebrew/bin:/usr/local/bin:$PATH\" && ls -la skills/"
+}
