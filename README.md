@@ -1,10 +1,10 @@
-# Hanria OpenRelay Agent Skills (`skills.sh` Staged Bundle)
+# Hanria OpenRelay Agent Skills (`skills.sh` Live Bundle)
 
-> **Release Status:** `PRE_ACTIVATION_HOLD` — Staged offline pending Final GA VP clearance and owner `APPROVE PUSH`.
+> **Release Status:** **LIVE (Apache-2.0 Thin Edge)** — Stage 1–3 public distribution live across GitHub, `skills.sh`, npm (`@hanria/openrelay-mcp-bridge@0.1.0`), and the Official MCP Registry (`ai.hanria/openrelay-verify@0.1.0`). Hanria Core remains pre-GA (`pre_activation_hold: true`).
 
 Zero-account, zero-crypto agent skills for running **OpenRelay** and cryptographically signed **Local Tag Model (TLM)** packs across 75+ coding and autonomous agent harnesses (`Claude Code`, `Codex CLI`, `Cursor`, `OpenCode`, `OpenClaw`, `Kiro`).
 
-## Post-GA One-Command Install
+## One-Command Install
 
 ```bash
 npx skills add hanria-ai/openrelay-skills
