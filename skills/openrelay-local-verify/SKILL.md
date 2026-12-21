@@ -5,7 +5,7 @@ description: Install and verify Hanria OpenRelay local edge routing with signed 
 
 # OpenRelay Local Verify
 
-Use this skill when an autonomous agent or developer needs fast, local, cryptographically verified execution routing without cloud API lock-in, OAuth setup, or billing prompts.
+Use this skill when an autonomous agent or developer needs fast, local, cryptographically verified execution routing without cloud API lock-in, OAuth setup, or billing prompts. Fast transport (23 ms) solves reach, not counterparty risk; in HANRIA's internal-zone design (`preActivationHold: true`, not live), pairing transport with re-executable proofs and slashable standing targets `AUTO_EXECUTE` (`t_human_queue = 0` in the internal zone). Live today (advisory-only; cannot enforce): local stdio SHA-256 hash-bound ROI receipts via `@hanria/openrelay-mcp-bridge@0.1.0` and Ed25519 mandate check receipts via `https://check.hanria.ai`.
 
 ## When to Use
 
