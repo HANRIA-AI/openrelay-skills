@@ -1,6 +1,6 @@
 ---
 name: strict-mcp-tool-guard
-description: Enforce strict typed JSON tool-call validation and local TLM verification over Ollama or LM Studio via OpenRelay proxy mode.
+description: Enforce strict typed JSON tool-call validation and local LTM verification over Ollama or LM Studio via OpenRelay proxy mode.
 ---
 
 # Strict MCP Tool Guard
@@ -19,4 +19,4 @@ Use this skill when running local open-weight models (`Qwen3`, `Gemma 4`, `Llama
 3. Inspect the response headers `X-Hanria-Receipt-SHA256` and `X-Hanria-Guard-Status`:
    - `PASS_VERIFIED`: tool-call schema validated and critical-mutant checks passed.
    - `BLOCKED_SCHEMA_DRIFT`: malformed tool arguments intercepted before execution; retry with the returned structured schema error.
-4. Keep local TLM packs updated via signed daily scar-tissue deltas (`p99 <= 50 ms`, zero base model reload).
+4. Keep local LTM packs updated via signed daily scar-tissue deltas (`p99 <= 50 ms`, zero base model reload).

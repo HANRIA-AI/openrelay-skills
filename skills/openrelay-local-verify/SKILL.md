@@ -1,6 +1,6 @@
 ---
 name: openrelay-local-verify
-description: Install and verify Hanria OpenRelay local edge routing with signed TLM packs and proof-carrying JSON ROI receipts in under 60 seconds.
+description: Install and verify Hanria OpenRelay local edge routing with signed LTM packs and proof-carrying JSON ROI receipts in under 60 seconds.
 ---
 
 # OpenRelay Local Verify
@@ -9,8 +9,8 @@ Use this skill when an autonomous agent or developer needs fast, local, cryptogr
 
 ## When to Use
 
-- Bootstrapping local verified TLM pack execution on a workstation or edge host.
-- Checking whether a local OpenRelay binary and starter TLM pack pass SHA-256 and Ed25519 signature verification.
+- Bootstrapping local verified LTM pack execution on a workstation or edge host.
+- Checking whether a local OpenRelay binary and starter LTM pack pass SHA-256 and Ed25519 signature verification.
 - Inspecting proof-carrying JSON ROI receipts (`local_pass_lift_bps`, critical mutants caught, frontier calls avoided).
 
 ## Workflow
@@ -28,5 +28,5 @@ Use this skill when an autonomous agent or developer needs fast, local, cryptogr
 
 ## Guardrails
 
-- Reject any unsigned binary or TLM pack fail-closed.
+- Reject any unsigned binary or LTM pack fail-closed.
 - Confirm foreground preemption yields within `<= 1.0s` whenever host foreground compute or battery/thermal thresholds trigger.

@@ -9,7 +9,7 @@ Use this skill before installing or executing any unverified third-party `SKILL.
 
 ## When to Use
 
-- Auditing newly discovered community skills from `skills.sh`, GitHub, or ClawHub before enabling them in a workspace.
+- Screening newly discovered community skills from `skills.sh`, GitHub, or ClawHub before enabling them in a workspace.
 - Guarding an autonomous agent loop against hidden Unicode instructions, credential reads, or reverse-shell prerequisite commands.
 
 ## Workflow
